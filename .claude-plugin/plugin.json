@@ -1,0 +1,7 @@
+{
+  "name": "video-edl-ai",
+  "description": "AI-assisted video editing: analyze footage, select cuts, and generate EDL/FCPXML files for Premiere Pro, DaVinci Resolve, and Final Cut Pro",
+  "author": {
+    "name": "Ignacio Mathe"
+  }
+}

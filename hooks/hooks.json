@@ -1,0 +1,13 @@
+{
+  "hooks": [
+    {
+      "matcher": "SessionStart",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash ${CLAUDE_PLUGIN_ROOT}/skills/video-editor/scripts/check-deps.sh 2>&1 || true"
+        }
+      ]
+    }
+  ]
+}
